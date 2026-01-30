@@ -1,17 +1,51 @@
-# Health Insurance Renewal Prediction and Customer Segmentation Analysis
+# 🏥 Health Insurance Renewal Prediction and Customer Segmentation Analysis
 
-This project predicts whether a customer will renew their health insurance policy using machine learning models.  
-Customer segmentation is performed to support business decision-making.
+## 📌 Project Overview
+This project predicts whether a customer will renew their health insurance policy and groups customers into meaningful segments using machine learning techniques.
 
-## How to Run
-1. Install requirements:
-   pip install -r requirements.txt
-2. Train models:
-   python main.py
-3. Predict renewal:
-   python predict.py
+It helps insurance companies:
+- Identify customers likely to not renew
+- Take proactive retention actions
+- Understand customer behavior through segmentation
 
-## Output
-- best_renewal_model.pkl
-- model_metrics.csv
-- customer_segmentation.csv
+---
+
+## 🎯 Objectives
+- Build a machine learning model to predict policy renewal
+- Segment customers using clustering techniques
+- Compare multiple ML models and select the best one
+- Provide a reusable prediction pipeline
+
+---
+
+## 🧠 Machine Learning Tasks
+
+### 1️⃣ Insurance Renewal Prediction (Classification)
+- **Target Variable:** `Renewal`
+- **Models Used:**
+  - Logistic Regression
+  - Random Forest
+  - Gradient Boosting
+  - XGBoost
+- **Evaluation Metrics:**
+  - Accuracy
+  - Precision
+  - Recall
+  - F1-score
+
+### 2️⃣ Customer Segmentation (Clustering)
+- **Algorithm:** KMeans
+- **Purpose:** Group customers based on similar characteristics for targeted strategies
+
+---
+
+## 📂 Project Structure
+```
+├── Final_Dataset.csv
+├── train_models.py
+├── segmentation.py
+├── main.py
+├── predict.py
+├── best_renewal_model.pkl
+├── requirements.txt
+```
